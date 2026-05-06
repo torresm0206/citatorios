@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{datatool}
+\usepackage{pgffor}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{left=1.8 cm, right=1.8 cm, top=1 cm, bottom=1 cm}
+\pagestyle{empty}
+
+
+\DTLloaddb{ManzanaX}{Manzanas/Manzana1_2025.csv} %Solo cambiar el archivo csv de cada manzana
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana2_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana3_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana4_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana5_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana6_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana7_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana8_1_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana8_2_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana9_2025.csv}
+%\DTLloaddb{ManzanaX}{Manzanas/Manzana10_2025.csv}
+\begin{document}
+% Iterar sobre cada manzana
+\def\listamanzanas{ManzanaX}
+
+% Iterar sobre cada manzana
+\foreach \manzana in \listamanzanas {
+    \DTLforeach*{\manzana}{\nombre=NOMBRE}{
+        \leavevmode % <--- ¡Clave para evitar errores!
+        \parbox{\textwidth}{ % <--- Reemplaza minipage
+            San Antonio Alpanocan, Tochimilco, Puebla, a 6 de Mayo de 2026
+
+            \begin{flushright}
+            \textbf{Asunto: CITATORIO ASAMBLEA GENERAL}
+            \end{flushright}
+
+C. \nombre\\
+Por medio del presente me dirijo a usted, para saludarlo y a la vez invitarlo a participar en la Asamblea General que se llevará a cabo el día domingo 10 de mayo de 2026, a las 8:00 de la mañana en el la Plaza Pública de esta comunidad, donde se trataran Asuntos de Suma Importancia.\\  
+En caso de no asistir estará conforme con los acuerdos que se tomen.
+
+\centering
+\includegraphics[scale=0.45]{imagenes/firma.png}
+%\vspace{2cm}
+
+\flushleft\small{Jefe de Manzana 1: Belen Castillo Perez}
+%\flushleft\small{Jefe de Manzana 2: Helmer David Olivares Ramírez}
+%\flushleft\small{Jefe de Manzana 3: Javier Milán Lima}
+%\flushleft\small{Jefe de Manzana 4: Cirilo Cardenas Lima}
+%\flushleft\small{Jefe de Manzana 5: Crispín Maya Lima}
+%\flushleft\small{Jefe de Manzana 6: Floricel Galeana Martinez}
+%\flushleft\small{Jefe de Manzana 7: Oracio Morales Rojas}
+%\flushleft\small{Jefe de Manzana 8.1: Luis Adrian Morales Calderón}
+%\flushleft\small{Jefe de Manzana 8.2: Fredi Cantero Torres}
+%\flushleft\small{Jefe de Manzana 9: Eredi Manuel Calderón Castillo}
+%\flushleft\small{Jefe de Manzana 10: Juan José Aguilar Maya}
+\vspace{0.15cm}
+\hrule
+\vspace{0.15cm}
+
+		}
+	}
+}
+
+\end{document}
