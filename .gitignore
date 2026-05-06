@@ -1,0 +1,25 @@
+# Entorno virtual Python
+venv/
+
+# Salidas generadas
+salida/
+temp/
+
+# Archivos temporales de LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+
+# PDFs generados
+*.pdf
+
+# Caché Python
+__pycache__/
+*.pyc
+
+#Readme
+MyReadme.txt

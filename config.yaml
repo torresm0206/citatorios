@@ -1,0 +1,62 @@
+fecha_documento: "San Antonio Alpanocan, Tochimilco, Puebla, a 6 de mayo de 2026"
+
+asunto: "CITATORIO ASAMBLEA GENERAL"
+
+fecha_asamblea: "domingo 10 de mayo de 2026"
+hora_asamblea: "8:00 de la mañana"
+lugar_asamblea: "la Plaza Pública de esta comunidad"
+
+cuerpo: >
+  Por medio del presente me dirijo a usted, para saludarlo y a la vez
+  invitarlo a participar en la Asamblea General que se llevará a cabo
+  el día {fecha_asamblea}, a las {hora_asamblea} en {lugar_asamblea},
+  donde se tratarán asuntos de suma importancia.
+
+  En caso de no asistir, estará conforme con los acuerdos que se tomen.
+
+firma: "imagenes/firma.png"
+
+manzanas:
+  - nombre: "Manzana 1"
+    archivo_csv: "Manzanas/Manzana1_2025.csv"
+    jefe: "Belen Castillo Perez"
+
+  - nombre: "Manzana 2"
+    archivo_csv: "Manzanas/Manzana2_2025.csv"
+    jefe: "Helmer David Olivares Ramírez"
+
+  - nombre: "Manzana 3"
+    archivo_csv: "Manzanas/Manzana3_2025.csv"
+    jefe: "Javier Milán Lima"
+
+  - nombre: "Manzana 4"
+    archivo_csv: "Manzanas/Manzana4_2025.csv"
+    jefe: "Cirilo Cardenas Lima"
+
+  - nombre: "Manzana 5"
+    archivo_csv: "Manzanas/Manzana5_2025.csv"
+    jefe: "Crispín Maya Lima"
+
+  - nombre: "Manzana 6"
+    archivo_csv: "Manzanas/Manzana6_2025.csv"
+    jefe: "Floricel Galeana Martinez"
+
+  - nombre: "Manzana 7"
+    archivo_csv: "Manzanas/Manzana7_2025.csv"
+    jefe: "Oracio Morales Rojas"
+
+  - nombre: "Manzana 8.1"
+    archivo_csv: "Manzanas/Manzana8_1_2025.csv"
+    jefe: "Luis Adrian Morales Calderón"
+
+  - nombre: "Manzana 8.2"
+    archivo_csv: "Manzanas/Manzana8_2_2025.csv"
+    jefe: "Fredi Cantero Torres"
+
+  - nombre: "Manzana 9"
+    archivo_csv: "Manzanas/Manzana9_2025.csv"
+    jefe: "Eredi Manuel Calderón Castillo"
+
+  - nombre: "Manzana 10"
+    archivo_csv: "Manzanas/Manzana10_2025.csv"
+    jefe: "Juan José Aguilar Maya"
